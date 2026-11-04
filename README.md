@@ -39,8 +39,8 @@ Hi, I'm known as jerlendds online ❆ dare you to *click the badges* ;)
 - Fan of Linux, *BSD, and F/OSS Software.
 - Dangerously curious...
 - Pursuing _intelligent physically learning systems_ via reservoir computing nanotech in my free-time...
-- Currently a software developer and amateur independent scientist.
-- Planning to study nano-engineering formally in the coming years.
+- Currently a software developer and amateur independent scientist for fun.
+
 - Personal site: <https://graphsociety.org>
 <br/>
 
