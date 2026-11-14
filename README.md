@@ -37,10 +37,13 @@ Hi, I'm known as jerlendds online ❆ dare you to *click the badges* ;)
 - Self-Taught.
 - Life-Long Learner.
 - Fan of Linux, *BSD, and F/OSS Software.
+- Currently a software developer.
 - Dangerously curious...
-- Pursuing _intelligent physically learning systems_ via reservoir computing nanotech in my free-time...
-- Currently a software developer and amateur independent scientist for fun.
-
-- Personal site: <https://graphsociety.org>
+- Getting into independent science (amateur level) for fun. Won't be anything too serious :)
+  - Investigating physical learning systems.
+  - Reservoir computing nanotech (Ag in hydrogels).
+  - Self-assembly.
+  - etc...
+- Say hello: <https://graphsociety.org>
 <br/>
 
