@@ -44,6 +44,6 @@ Hi, I'm known as jerlendds online ❆ dare you to *click the badges* ;)
   - Reservoir computing nanotech (Ag in hydrogels).
   - Self-assembly.
   - etc...
-- Say hello: <https://graphsociety.org/chat>
+- <!-- I see you spying on me, come say hi, I won't bite <https://graphsociety.org/chat> :) -->
 <br/>
 
