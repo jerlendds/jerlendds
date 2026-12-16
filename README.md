@@ -40,10 +40,6 @@ Hi, I'm known as jerlendds online ❆ dare you to *click the badges* ;)
 - Currently a software developer.
 - Dangerously curious...
 - Getting into independent science (amateur level) for fun. Won't be anything too serious :)
-  - Investigating physical learning systems.
-  - Reservoir computing nanotech (Ag in hydrogels).
-  - Self-assembly.
-  - etc...
 - <!-- I see you spying on me, come say hi, I won't bite <https://graphsociety.org/chat> :) -->
 <br/>
 
